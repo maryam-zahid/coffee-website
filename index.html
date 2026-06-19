@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Brew Haven Coffee Shop</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-black text-white">
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="bg-black/80 backdrop-blur-md fixed w-full z-50">
+
+  <div class="container mx-auto px-8 py-5 flex justify-between items-center">
+
+    <h1 class="text-3xl font-bold text-yellow-500">
+      ☕ Brew Haven
+    </h1>
+
+    <ul class="hidden md:flex gap-8">
+
+      <li><a href="#home" class="hover:text-yellow-500">Home</a></li>
+      <li><a href="#about" class="hover:text-yellow-500">About</a></li>
+      <li><a href="#products" class="hover:text-yellow-500">Products</a></li>
+      <li><a href="#menu" class="hover:text-yellow-500">Menu</a></li>
+      <li><a href="#blogs" class="hover:text-yellow-500">Blogs</a></li>
+      <li><a href="#contact" class="hover:text-yellow-500">Contact</a></li>
+
+    </ul>
+
+  </div>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section
+id="home"
+class="min-h-screen flex items-center">
+
+<div class="container mx-auto px-10">
+
+<div class="grid md:grid-cols-2 gap-10 items-center">
+
+<div>
+
+<h1 class="text-6xl font-bold mb-6">
+
+Enjoy Fresh
+<span class="text-yellow-500">
+Coffee Everyday
+</span>
+
+</h1>
+
+<p class="text-gray-400 text-lg mb-8">
+
+Experience premium coffee,
+fresh tea, desserts and snacks
+in our cozy café.
+
+</p>
+
+<button
+class="bg-yellow-500 text-black
+px-8 py-4 rounded-full
+font-bold hover:scale-110
+duration-300">
+
+Order Now
+
+</button>
+
+</div>
+
+<div class="text-center">
+
+<img
+src="images/image.png"
+class="w-[400px] mx-auto floating">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section
+id="about"
+class="py-24 bg-gray-950">
+
+<div class="container mx-auto px-10">
+
+<h2
+class="text-5xl font-bold
+text-center text-yellow-500 mb-16">
+
+About Us
+
+</h2>
+
+<div
+class="grid md:grid-cols-2 gap-12 items-center">
+
+<img
+src="images/image14.png"
+class="rounded-3xl">
+
+<div>
+
+<h3 class="text-4xl font-bold mb-6">
+We Serve Happiness
+</h3>
+
+<p class="text-gray-400 text-lg">
+
+Welcome to Brew HEVAN, where every cup is made with care and passion. We serve rich coffee, refreshing tea, and delicious drinks in a warm and cozy atmosphere. Whether you're relaxing or meeting friends, we’re here to make every sip special and memorable.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+
+<section
+id="products"
+class="py-24">
+
+<div class="container mx-auto px-10">
+
+<h2
+class="text-5xl text-center
+font-bold text-yellow-500 mb-16">
+
+Our Products
+
+</h2>
+
+<div
+class="grid md:grid-cols-3
+lg:grid-cols-5 gap-8">
+
+<!-- Coffee -->
+<div class="card">
+<img src="images/image2.jpeg">
+<h3>☕ Coffee</h3>
+<p>Latte, Espresso, Cappuccino</p>
+</div>
+
+<!-- Tea -->
+<div class="card">
+<img src="images/image5.jpeg">
+<h3>🍵 Tea</h3>
+<p>Lemon Tea</p>
+</div>
+
+<!-- Desserts -->
+<div class="card">
+<img src="images/image7.jpeg">
+<h3>🧁 Desserts</h3>
+<p>Cakes and Brownies</p>
+</div>
+
+<!-- Drinks -->
+<div class="card">
+<img src="images/image8.png">
+<h3>🥤 Cold Drinks</h3>
+<p>Smoothies and Iced Coffee</p>
+</div>
+
+<!-- Snacks -->
+<div class="card">
+<img src="images/image9.png">
+<h3>🥐 Snacks</h3>
+<p>Sandwiches and Cookies</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= MENU ================= -->
+
+<!-- ================= MENU ================= -->
+<section id="menu" class="py-24 bg-gray-950">
+
+  <div class="container mx-auto px-10">
+
+    <!-- TITLE -->
+    <h2 class="text-5xl text-center text-yellow-500 font-bold mb-12">
+      Our Menu
+    </h2>
+
+    <!-- FILTER BUTTONS -->
+    <div class="flex justify-center flex-wrap gap-4 mb-10">
+
+      <button class="filter-btn text-white bg-yellow-500 px-4 py-2 rounded-lg hover:bg-yellow-600 transition"
+        onclick="filterMenu('all')">
+        All
+      </button>
+
+      <button class="filter-btn text-white bg-gray-800 px-4 py-2 rounded-lg hover:bg-gray-700 transition"
+        onclick="filterMenu('coffee')">
+        Coffee
+      </button>
+
+      <button class="filter-btn text-white bg-gray-800 px-4 py-2 rounded-lg hover:bg-gray-700 transition"
+        onclick="filterMenu('tea')">
+        Tea
+      </button>
+
+      <button class="filter-btn text-white bg-gray-800 px-4 py-2 rounded-lg hover:bg-gray-700 transition"
+        onclick="filterMenu('dessert')">
+        Desserts
+      </button>
+
+    </div>
+
+    <!-- MENU ITEMS -->
+    <div id="menuItems" class="grid md:grid-cols-3 gap-8">
+
+      <!-- ESPRESSO -->
+      <div class="menu-card coffee bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">☕ Espresso</h3>
+          <span class="text-yellow-400 font-bold text-lg">5$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Strong and rich coffee shot</p>
+      </div>
+
+      <!-- LATTE -->
+      <div class="menu-card coffee bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">☕ Latte</h3>
+          <span class="text-yellow-400 font-bold text-lg">6$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Smooth milk coffee with foam</p>
+      </div>
+
+      <!-- CAPPUCCINO -->
+      <div class="menu-card coffee bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">☕ Cappuccino</h3>
+          <span class="text-yellow-400 font-bold text-lg">6$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Classic Italian coffee</p>
+      </div>
+
+      <!-- GREEN TEA -->
+      <div class="menu-card tea bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">🍵 Green Tea</h3>
+          <span class="text-yellow-400 font-bold text-lg">4$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Fresh and healthy herbal tea</p>
+      </div>
+
+      <!-- MASALA TEA -->
+      <div class="menu-card tea bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">🍵 Masala Tea</h3>
+          <span class="text-yellow-400 font-bold text-lg">4$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Spiced traditional Pakistani tea</p>
+      </div>
+
+      <!-- BLACK TEA -->
+      <div class="menu-card tea bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">🍵 Black Tea</h3>
+          <span class="text-yellow-400 font-bold text-lg">3$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Simple and strong tea</p>
+      </div>
+
+      <!-- CAKE -->
+      <div class="menu-card dessert bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">🧁 Chocolate Cake</h3>
+          <span class="text-yellow-400 font-bold text-lg">6$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Soft creamy chocolate dessert</p>
+      </div>
+
+      <!-- DONUT -->
+      <div class="menu-card dessert bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">🍩 Donut</h3>
+          <span class="text-yellow-400 font-bold text-lg">3$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Sweet glazed donut</p>
+      </div>
+
+      <!-- BROWNIE -->
+      <div class="menu-card dessert bg-gray-900 p-6 rounded-2xl shadow-lg hover:scale-105 transition">
+        <div class="flex justify-between items-center">
+          <h3 class="text-xl font-semibold text-white">🍫 Brownie</h3>
+          <span class="text-yellow-400 font-bold text-lg">5$</span>
+        </div>
+        <p class="text-gray-400 mt-2">Rich chocolate brownie</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= BLOGS ================= -->
+
+<section
+id="blogs"
+class="py-24">
+
+<div class="container mx-auto px-10">
+
+<h2
+class="text-5xl text-center
+text-yellow-500 font-bold mb-16">
+
+Latest Blogs
+
+</h2>
+
+<div
+class="grid md:grid-cols-3 gap-8">
+
+<div class="blog-card">
+
+<img
+src="images/image10.png">
+
+<div class="p-6">
+
+<h3 class="text-2xl font-bold">
+Best Coffee Beans
+</h3>
+
+<p class="text-gray-400 mt-4">
+Learn about premium coffee beans.
+</p>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img
+src="images/image12.png">
+
+<div class="p-6">
+
+<h3 class="text-2xl font-bold">
+Brewing Methods
+</h3>
+
+<p class="text-gray-400 mt-4">
+Different techniques of brewing.
+</p>
+
+</div>
+
+</div>
+
+<div class="blog-card">
+
+<img
+src="images/image13.png">
+
+<div class="p-6">
+
+<h3 class="text-2xl font-bold">
+Benefits of Coffee
+</h3>
+
+<p class="text-gray-400 mt-4">
+Why tea improves your health.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section
+id="contact"
+class="py-24 bg-gray-950">
+
+<div class="text-center">
+
+<h2
+class="text-5xl font-bold
+text-yellow-500">
+
+Contact Us
+
+</h2>
+
+<p class="text-gray-400 mt-6">
+📧 brewhaven@gmail.com
+</p>
+
+<p class="text-gray-400 mt-2">
+📞 +92 300 1234567
+</p>
+
+<button
+id="messageBtn"
+class="mt-8 bg-yellow-500
+text-black px-8 py-4
+rounded-full font-bold
+hover:scale-110 duration-300">
+
+Send Message
+
+</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

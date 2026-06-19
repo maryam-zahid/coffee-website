@@ -1,0 +1,84 @@
+html{
+    scroll-behavior:smooth;
+}
+
+.floating{
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+.card{
+    background:#111;
+    padding:25px;
+    border-radius:25px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    height:180px;
+    width:100%;
+    object-fit:cover;
+    border-radius:20px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:25px;
+    font-weight:bold;
+}
+
+.card p{
+    color:gray;
+    margin-top:10px;
+}
+
+.menu-card{
+    background:black;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    font-size:22px;
+    transition:0.4s;
+}
+
+.menu-card:hover{
+    transform:scale(1.05);
+}
+
+.filter-btn{
+    background:#facc15;
+    color:black;
+    padding:12px 25px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+.blog-card{
+    background:#111;
+    border-radius:25px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.blog-card:hover{
+    transform:translateY(-10px);
+}
+
+.blog-card img{
+    height:250px;
+    width:100%;
+    object-fit:cover;
+}
